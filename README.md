@@ -33,3 +33,11 @@ Modular furniture 3D room configurator and live commercial estimator built with 
    - In **Authentication -> Sign-in method**, enable **Google**.
    - In **Authentication -> Settings -> Authorized domains**, add your Vercel domain (`your-app.vercel.app`).
    - In **Firestore Database -> Rules**, paste the rules from `firestore.rules` and publish.
+
+## Install as a Desktop App (Offline PWA)
+
+Once deployed on Vercel (HTTPS):
+- Open the site in **Google Chrome**, **Microsoft Edge**, or **macOS Safari**.
+- Click the **Install Desktop App** button inside **All Customers** or **Customer Setup**, or use the browser address bar install icon (or **File -> Add to Dock** in Safari).
+- Launches in its own standalone desktop window with offline 3D studio, rate card, and local estimate storage.
+

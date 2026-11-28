@@ -20,6 +20,7 @@ import { EstimateProject, FloorPlanType } from '../types/furniture';
 import { calculateProjectSummary, formatMoney } from '../utils/pricing';
 import { toFeet } from '../utils/units';
 import { getFirebaseProjectId } from '../lib/firebase';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface AllCustomersViewProps {
   projects: EstimateProject[];
@@ -240,6 +241,8 @@ export const AllCustomersView: React.FC<AllCustomersViewProps> = ({
               <span>Sign in with Google (Cloud Sync)</span>
             </button>
           )}
+
+          <PWAInstallButton />
 
           <button
             type="button"

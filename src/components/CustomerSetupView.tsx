@@ -13,6 +13,7 @@ import {
 import { FLOOR_PLAN_TEMPLATES, buildRoomsFromTemplate, createId } from '../data/catalog';
 import { EstimateProject, FloorPlanType, RoomConfig } from '../types/furniture';
 import { formatMoney } from '../utils/pricing';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface CustomerSetupViewProps {
   project: EstimateProject;
@@ -119,6 +120,7 @@ export const CustomerSetupView: React.FC<CustomerSetupViewProps> = ({
             <Plus className="w-3.5 h-3.5" />
             <span>New Estimate</span>
           </button>
+          <PWAInstallButton />
           <button
             type="button"
             onClick={onProceedToStudio}

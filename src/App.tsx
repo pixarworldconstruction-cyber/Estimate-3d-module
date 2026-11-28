@@ -23,6 +23,7 @@ import { StudioWorkspace } from './components/StudioWorkspace';
 import { LiveEstimateView } from './components/LiveEstimateView';
 import { RateCardView } from './components/RateCardView';
 import { ShareModal } from './components/ShareModal';
+import { OfflineIndicator } from './components/PWAInstallButton';
 import { Viewport3DHandle } from './components/Viewport3D';
 
 type AppTab = 'customers' | 'setup' | 'studio' | 'estimate' | 'rates';
@@ -401,6 +402,8 @@ export default function App() {
         summary={summary}
         onDownloadPdf={() => handleDownloadPdf(activeProject)}
       />
+
+      <OfflineIndicator />
     </div>
   );
 }

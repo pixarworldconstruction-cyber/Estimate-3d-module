@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#18181B" />
+  <g transform="translate(88, 84)">
+    <!-- Isometric modular wardrobe / room block -->
+    <polygon points="168,24 316,104 168,184 20,104" fill="#F6F5F0" />
+    <polygon points="20,104 168,184 168,344 20,264" fill="#D6D3CD" />
+    <polygon points="168,184 316,104 316,264 168,344" fill="#B45309" />
+    <!-- Door split & architectural handles -->
+    <line x1="242" y1="144" x2="242" y2="304" stroke="#18181B" stroke-width="8" />
+    <line x1="226" y1="205" x2="226" y2="245" stroke="#F6F5F0" stroke-width="8" stroke-linecap="round" />
+    <line x1="258" y1="188" x2="258" y2="228" stroke="#F6F5F0" stroke-width="8" stroke-linecap="round" />
+    <!-- Inner shelf grid lines on left face -->
+    <line x1="20" y1="184" x2="168" y2="264" stroke="#18181B" stroke-width="6" stroke-opacity="0.35" />
+    <line x1="94" y1="144" x2="94" y2="304" stroke="#18181B" stroke-width="6" stroke-opacity="0.35" />
+  </g>
+</svg>
