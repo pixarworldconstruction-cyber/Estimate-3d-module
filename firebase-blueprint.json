@@ -1,0 +1,30 @@
+{
+  "entities": {
+    "EstimateProject": {
+      "title": "EstimateProject",
+      "description": "A modular furniture customer profile, 3D room layout, furniture items, rate card, and commercial estimate.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "ownerUid": { "type": "string", "maxLength": 128 },
+        "floorPlanType": { "type": "string", "enum": ["2bhk", "3bhk", "4bhk", "custom"] },
+        "customer": { "type": "object" },
+        "rooms": { "type": "array" },
+        "items": { "type": "array" },
+        "discountType": { "type": "string", "enum": ["percentage", "amount"] },
+        "discountValue": { "type": "number" },
+        "taxPercent": { "type": "number" },
+        "currencySymbol": { "type": "string", "maxLength": 8 },
+        "rateCard": { "type": "object" },
+        "updatedAt": { "type": "string", "maxLength": 64 }
+      },
+      "required": ["id", "ownerUid", "floorPlanType", "customer", "rooms", "items", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/projects/{projectId}": {
+      "schema": { "$ref": "#/entities/EstimateProject" },
+      "description": "Stores customer profiles, 3D room layouts, modular furniture components, and live estimate pricing per user."
+    }
+  }
+}
